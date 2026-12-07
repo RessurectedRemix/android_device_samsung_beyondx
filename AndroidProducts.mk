@@ -14,9 +14,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_beyondx.mk
+    $(LOCAL_DIR)/rr_beyondx.mk
 
 COMMON_LUNCH_CHOICES := \
-    infinity_beyondx-eng \
-    infinity_beyondx-user \
-    infinity_beyondx-userdebug
+    rr_beyondx-eng \
+    rr_beyondx-user \
+    rr_beyondx-userdebug
