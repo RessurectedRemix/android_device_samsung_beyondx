@@ -24,10 +24,6 @@ vendor/firmware/bcm4375B1_murata.hcd
 vendor/firmware/bcm4375B1_semco.hcd
 vendor/firmware/bcm4375B1_semco_sem.hcd
 
-## Camera - from beyondx - G977BXXSBGVA9
-vendor/lib64/hw/camera.exynos9820.so|70b3b988b1150ce19c2c85b17c5975135b26fae5
-vendor/lib64/libexynoscamera3.so|b014e244d39d7dc6e9cb9d355200af980a81fb6f|b014e244d39d7dc6e9cb9d355200af980a81fb6f
-
 ## Camera dependencies
 vendor/lib64/libTOFProc_interface.so
 vendor/lib64/libiu456_datapath_processor.so
